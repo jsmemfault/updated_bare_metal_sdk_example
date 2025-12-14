@@ -1,0 +1,11 @@
+/*
+ * Memfault trace reason definitions for nRF54L15 BLE LBS
+ *
+ * This file defines custom trace reasons for the Memfault SDK.
+ * For a minimal integration, we'll keep this empty.
+ */
+
+// Example trace reasons (commented out):
+// MEMFAULT_TRACE_REASON_DEFINE(BleConnectionFailed)
+// MEMFAULT_TRACE_REASON_DEFINE(ButtonPressed)
+// MEMFAULT_TRACE_REASON_DEFINE(LedCommandReceived)

@@ -1,0 +1,30 @@
+# Build artifacts
+ble_lbs_memfault/build/
+
+# West workspace and dependencies (pulled via west init/update)
+.west/
+nrf-bm/
+nrf/
+nrfxlib/
+zephyr/
+modules/
+bootloader/
+test/
+ncs/
+nrf54l_workspace/
+
+# Memfault SDK (clone separately)
+memfault-firmware-sdk/
+
+# Python virtual environment
+.venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store

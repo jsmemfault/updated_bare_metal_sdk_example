@@ -1,0 +1,17 @@
+/*
+ * Memfault metrics heartbeat definitions for nRF54L15 BLE LBS
+ *
+ * This file defines custom metrics to be collected in heartbeat intervals.
+ * For a minimal integration, we define a few basic metrics.
+ */
+
+// BLE connection metrics
+MEMFAULT_METRICS_KEY_DEFINE(ble_connection_count, kMemfaultMetricType_Unsigned)
+MEMFAULT_METRICS_KEY_DEFINE(ble_disconnect_count, kMemfaultMetricType_Unsigned)
+
+// LED Button Service metrics
+MEMFAULT_METRICS_KEY_DEFINE(led_on_count, kMemfaultMetricType_Unsigned)
+MEMFAULT_METRICS_KEY_DEFINE(button_press_count, kMemfaultMetricType_Unsigned)
+
+// System uptime
+MEMFAULT_METRICS_KEY_DEFINE(uptime_ms, kMemfaultMetricType_Unsigned)
